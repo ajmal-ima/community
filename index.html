@@ -2,7 +2,7 @@
 <html lang="en-IN">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://ajmalscience.goatcounter.com; connect-src 'self' https://ajmalscience.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://embed.lu.ma; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://embed.lu.ma; font-src https://fonts.gstatic.com; img-src 'self' data: https://ajmalscience.goatcounter.com https://embed.lu.ma; frame-src https://luma.com; connect-src 'self' https://ajmalscience.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Community · Ajmal Ibn Mohammed Althaf · community.ajmal.science</title>
   <meta name="description" content="Free, open places to learn physics and quantum computing together, mostly in Kerala and often in Malayalam: a WhatsApp channel, a Telegram group and a YouTube channel." />
@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/notebook.css" />
+  <link rel="stylesheet" href="/notebook.css?v=20261209" />
   <style>:root { --hl: var(--c-red); --hl-ink: var(--c-red); }</style>
   <script type="application/ld+json">
   {
@@ -44,6 +44,8 @@
   </script>
   
   <script defer src="/gc.js"></script>
+  <script defer src="/event.js?v=20261209"></script>
+  <script defer id="luma-checkout" src="https://embed.lu.ma/checkout-button.js"></script>
   <script defer data-goatcounter="https://ajmalscience.goatcounter.com/count" src="/count.js"></script>
 </head>
 <body>
@@ -77,6 +79,24 @@
         A few open places where I share physics and quantum computing with anyone
         who wants it, mostly in Kerala and often in Malayalam. All of them are free.
       </p>
+    </section>
+
+    <!-- Upcoming event. event.js hides this block after data-until; remove it once the event is over. -->
+    <section class="sec event" id="event" data-until="2026-12-29T13:00:00Z">
+      <div class="wrap narrow">
+        <h2><span>Quantum For Everyone</span></h2>
+        <p class="meta">Tuesday 29 December 2026, 5:30 to 6:30 PM IST · online, on Google Meet</p>
+        <p>
+          An open conversation about the quantum world. No lecture and no prerequisites,
+          just curious people talking about quantum physics together. Students, researchers
+          and anyone who is simply curious are welcome.
+        </p>
+        <p>Registration needs a quick approval from me, then you'll get the joining details.</p>
+        <p style="margin-top:1.2rem"><a class="btn go" href="https://luma.com/event/evt-CzwSlPZF2b9AQtc" data-luma-action="checkout" data-luma-event-id="evt-CzwSlPZF2b9AQtc" rel="noopener">Register on Luma</a></p>
+        <div class="event-embed">
+          <iframe src="https://luma.com/embed/event/evt-CzwSlPZF2b9AQtc/simple" title="Quantum For Everyone, registration on Luma" loading="lazy" allow="fullscreen; payment"></iframe>
+        </div>
+      </div>
     </section>
 
     <section class="sec" id="join">
